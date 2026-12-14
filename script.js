@@ -1,159 +1,122 @@
-// =========================================
-// 1. Dark / Light Theme Toggle
-// =========================================
-const themeToggleBtn = document.getElementById('theme-toggle');
-const htmlEl = document.documentElement;
-const savedTheme = localStorage.getItem('portfolio-theme') || 'light';
+// Theme Switcher
+const themeBtn = document.getElementById('theme-toggle');
+const root = document.documentElement;
+const saved = localStorage.getItem('ud-theme') || 'dark';
+root.setAttribute('data-theme', saved);
+setThemeIcon(saved);
 
-htmlEl.setAttribute('data-theme', savedTheme);
-updateThemeIcon(savedTheme);
-
-themeToggleBtn.addEventListener('click', () => {
-  const current = htmlEl.getAttribute('data-theme');
-  const next = current === 'light' ? 'dark' : 'light';
-  htmlEl.setAttribute('data-theme', next);
-  localStorage.setItem('portfolio-theme', next);
-  updateThemeIcon(next);
+themeBtn.addEventListener('click', () => {
+  const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  root.setAttribute('data-theme', next);
+  localStorage.setItem('ud-theme', next);
+  setThemeIcon(next);
 });
 
-function updateThemeIcon(theme) {
-  const icon = themeToggleBtn.querySelector('i');
-  icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+function setThemeIcon(theme) {
+  themeBtn.querySelector('i').className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
 }
 
-// =========================================
-// 2. Mobile Navigation Menu
-// =========================================
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-const navLinks = document.getElementById('nav-links');
+// Mobile Menu
+const menuBtn = document.getElementById('menu-toggle');
+const navMenu = document.getElementById('nav-menu');
+menuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navMenu.classList.remove('open')));
 
-mobileMenuBtn.addEventListener('click', () => {
-  navLinks.classList.toggle('active');
-});
+// Project Filter
+const pills = document.querySelectorAll('.filter-pill');
+const cards = document.querySelectorAll('.proj-card');
 
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('active');
-  });
-});
-
-// =========================================
-// 3. Project Category Filtering
-// =========================================
-const filterBtns = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('.project-card');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const category = btn.getAttribute('data-filter');
-    projectCards.forEach(card => {
-      const cardCats = card.getAttribute('data-category');
-      if (category === 'all' || cardCats.includes(category)) {
-        card.style.display = 'flex';
-      } else {
-        card.style.display = 'none';
-      }
+pills.forEach(pill => {
+  pill.addEventListener('click', () => {
+    pills.forEach(p => p.classList.remove('active'));
+    pill.classList.add('active');
+    const filter = pill.dataset.filter;
+    cards.forEach(card => {
+      card.style.display = (filter === 'all' || card.dataset.cat === filter) ? 'flex' : 'none';
     });
   });
 });
 
-// =========================================
-// 4. Project Case Study Modal
-// =========================================
-const projectDetails = {
+// Case Study Modal
+const cases = {
   transit: {
-    title: 'Lanka Transit Pro — Smart Public Transit & Live Tracker',
-    tag: 'Full-Stack & GIS Mapping',
-    body: `
-      <p><strong>System Overview:</strong> An all-island Sri Lankan public transport web platform designed to help daily commuters track buses and trains, compare fares, and book seats digitally.</p>
+    tag: 'Transit & Mapping',
+    title: 'Lanka Transit Pro',
+    html: `
+      <p>Smart public transport web platform built for Sri Lankan commuters to explore routes, compare fares, view distance charts, book seats, and generate QR e-tickets.</p>
       <ul>
-        <li><strong>Interactive Route Mapping:</strong> Built with Leaflet.js to visualize train lines, bus corridors, and live community-reported locations.</li>
-        <li><strong>Fare & Distance Analytics:</strong> Integrated Chart.js charts comparing travel distances, scenic routes, and ticket pricing.</li>
-        <li><strong>E-Ticket Generation:</strong> Automated seat booking flow generating scannable QR e-tickets for passengers.</li>
+        <li>Interactive maps powered by Leaflet.js and community live location updates.</li>
+        <li>Route and fare visualizations built with Chart.js and Bootstrap 5.</li>
       </ul>
     `
   },
   medicare: {
-    title: 'MediCare+ — Multi-Role Telemedicine & Smart Pharmacy System',
-    tag: 'Healthcare & Cloud Database',
-    body: `
-      <p><strong>System Overview:</strong> A unified clinic and pharmacy management platform streamlining communication across four distinct user roles: Patients, Doctors, Pharmacists, and Administrators.</p>
+    tag: 'Telemedicine & Cloud',
+    title: 'MediCare+',
+    html: `
+      <p>Multi-role healthcare platform supporting Patient, Doctor, Pharmacist, and Admin portals with Supabase backend integration.</p>
       <ul>
-        <li><strong>Role-Based Dashboards:</strong> Dedicated portals for appointment booking, clinical consultations, stock control, and system administration.</li>
-        <li><strong>AI Symptom Checker:</strong> Preliminary symptom triage helping patients identify relevant medical departments before booking.</li>
-        <li><strong>QR Prescription Verification:</strong> Digital prescriptions backed by Supabase allowing pharmacists to verify authenticity and dispense medication accurately.</li>
+        <li>Video consultation workflows and AI-assisted symptom checking.</li>
+        <li>Smart pharmacy inventory and QR electronic prescription verification.</li>
       </ul>
     `
   },
   fintrack: {
-    title: 'FinTrack — Personal Expense & Budget Manager',
-    tag: 'FinTech & Data Visualization',
-    body: `
-      <p><strong>System Overview:</strong> A personal financial tracking web application built to help users manage monthly budgets, control category-level spending, and achieve savings goals.</p>
+    tag: 'Personal Finance',
+    title: 'FinTrack',
+    html: `
+      <p>Personal expense and budget management system built with PHP, MySQL, JavaScript, and Chart.js.</p>
       <ul>
-        <li><strong>Visual Analytics:</strong> Interactive Chart.js breakdowns illustrating income vs. expense ratios and category distributions.</li>
-        <li><strong>Budget & Goal Tracking:</strong> Real-time progress indicators warning users when approaching monthly spending limits.</li>
-        <li><strong>Usability & Export:</strong> Includes responsive Dark/Light themes and one-click CSV data export for spreadsheet analysis.</li>
+        <li>Tracks monthly budgets, savings goals, and spending analytics.</li>
+        <li>Includes dark/light mode support and CSV report export.</li>
       </ul>
     `
   }
 };
 
-const modal = document.getElementById('project-modal');
-const modalTitle = document.getElementById('modal-title');
-const modalTag = document.getElementById('modal-tag');
-const modalBody = document.getElementById('modal-body');
-const modalClose = document.getElementById('modal-close');
+const modal = document.getElementById('case-modal');
+const mTag = document.getElementById('m-tag');
+const mTitle = document.getElementById('m-title');
+const mBody = document.getElementById('m-body');
+const mClose = document.getElementById('modal-x');
 
-document.querySelectorAll('.view-details-btn').forEach(btn => {
+document.querySelectorAll('.open-case').forEach(btn => {
   btn.addEventListener('click', () => {
-    const key = btn.getAttribute('data-project');
-    const data = projectDetails[key];
-    if (data) {
-      modalTitle.textContent = data.title;
-      modalTag.textContent = data.tag;
-      modalBody.innerHTML = data.body;
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
-    }
+    const item = cases[btn.dataset.id];
+    if (!item) return;
+    mTag.textContent = item.tag;
+    mTitle.textContent = item.title;
+    mBody.innerHTML = item.html;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
   });
 });
 
-modalClose.addEventListener('click', closeModal);
-modal.addEventListener('click', (e) => {
-  if (e.target === modal) closeModal();
-});
-
-function closeModal() {
+function closeCaseModal() {
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
 }
 
-// =========================================
-// 5. Contact Form Validation & Mailto Handler
-// =========================================
-const contactForm = document.getElementById('contact-form');
-const formFeedback = document.getElementById('form-feedback');
+mClose.addEventListener('click', closeCaseModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeCaseModal(); });
 
-contactForm.addEventListener('submit', (e) => {
+// Contact Form
+const cForm = document.getElementById('c-form');
+const cStatus = document.getElementById('c-status');
+
+cForm.addEventListener('submit', e => {
   e.preventDefault();
-  const name = document.getElementById('sender-name').value.trim();
-  const email = document.getElementById('sender-email').value.trim();
-  const message = document.getElementById('sender-message').value.trim();
+  const name = document.getElementById('c-name').value.trim();
+  const email = document.getElementById('c-email').value.trim();
+  const msg = document.getElementById('c-msg').value.trim();
 
-  if (!name || !email || !message) {
-    formFeedback.style.color = '#ef4444';
-    formFeedback.textContent = 'Please fill in all required fields before sending.';
+  if (!name || !email || !msg) {
+    cStatus.style.color = '#f87171';
+    cStatus.textContent = 'Please complete all fields.';
     return;
   }
 
-  formFeedback.style.color = '#10b981';
-  formFeedback.textContent = 'Opening your default email client to send the message...';
-
-  const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-  window.location.href = `mailto:dhananjaniupeksha3@gmail.com?subject=${subject}&body=${body}`;
+  cStatus.style.color = '#34d399';
+  cStatus.textContent = 'Opening your email client...';
+  window.location.href = `mailto:dhananjaniupeksha3@gmail.com?subject=${encodeURIComponent('Portfolio Contact from ' + name)}&body=${encodeURIComponent(msg + '\n\nFrom: ' + email)}`;
 });
