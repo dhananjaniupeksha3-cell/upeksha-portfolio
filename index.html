@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+         <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>V.M.U. Dhananjani | BICT (Hons) Undergraduate &amp; Software Developer</title>
-  <meta name="description" content="Portfolio of V.M.U. Dhananjani — Third-Year BICT (Hons) Undergraduate at University of Vavuniya building full-stack web applications and exploring AI/ML." />
+  <title>V.M.U. Dhananjani | BICT (Hons) Undergraduate &amp; Web Developer</title>
+  <meta name="description" content="Creative & professional portfolio of V.M.U. Dhananjani — BICT (Hons) Undergraduate at University of Vavuniya." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,35 +13,33 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="glow glow-1"></div>
-    <div class="glow glow-2"></div>
-  </div>
+  <div class="bg-orb orb-a" aria-hidden="true"></div>
+  <div class="bg-orb orb-b" aria-hidden="true"></div>
 
   <!-- Navigation -->
-  <header class="navbar">
-    <div class="container nav-inner">
+  <header class="topbar">
+    <div class="container nav-bar">
       <a href="#home" class="brand">
-        <span class="brand-mark">UD</span>
-        <span class="brand-text">Dhananjani<span class="brand-accent">.</span></span>
+        <span class="brand-badge">UD</span>
+        <span>Dhananjani<span class="accent-dot">.</span></span>
       </a>
 
-      <nav class="nav-menu" id="nav-menu">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#certifications" class="nav-link">Certifications</a>
-        <a href="#cv-section" class="nav-link">CV</a>
-        <a href="#contact" class="nav-cta">Get in Touch</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#certifications" class="nav-item">Certifications</a>
+        <a href="#cv-section" class="nav-item">CV</a>
+        <a href="#contact" class="nav-pill">Contact</a>
       </nav>
 
-      <div class="nav-controls">
-        <button id="theme-toggle" class="ctrl-btn" aria-label="Toggle theme" title="Toggle Dark / Light Mode">
+      <div class="nav-tools">
+        <button id="theme-btn" class="tool-btn" aria-label="Toggle theme" title="Switch Theme">
           <i class="fas fa-sun"></i>
         </button>
-        <button id="menu-toggle" class="ctrl-btn mobile-btn" aria-label="Toggle navigation menu">
+        <button id="menu-btn" class="tool-btn mobile-only" aria-label="Menu">
           <i class="fas fa-bars"></i>
         </button>
       </div>
@@ -49,134 +47,106 @@
   </header>
 
   <main>
-    <!-- 1. HOME / HERO -->
+    <!-- HERO SECTION WITH PROFILE PHOTO -->
     <section id="home" class="hero">
-      <div class="container hero-layout">
-        <div class="hero-left">
-          <div class="pill-badge">
-            <span class="dot-live"></span>
-            <span>Available for Internships • BICT (Hons) Year 3</span>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="role-tag">
+            <span class="live-dot"></span>
+            BICT (Hons) Undergraduate • University of Vavuniya
           </div>
 
-          <h1 class="hero-heading">
-            V.M.U. Dhananjani
-            <span class="hero-gradient">Crafting Web Systems &amp; Digital Solutions.</span>
+          <h1 class="hero-title">
+            Hello, I’m <span class="grad-text">V.M.U. Dhananjani</span>
           </h1>
 
-          <p class="hero-lead">
-            Third-Year BICT (Hons) undergraduate at the <strong>University of Vavuniya</strong> focused on full-stack web development, database architecture, structured system design, and practical AI/ML applications.
+          <p class="hero-subtitle">
+            Full-Stack Web Developer &amp; Aspiring Software / AI Engineer
           </p>
 
-          <div class="hero-actions">
-            <a href="#projects" class="btn-primary">
-              <span>View Projects</span>
+          <p class="hero-bio">
+            Motivated ICT undergraduate with hands-on experience in full-stack web development, database management, system analysis &amp; design, and exploring AI/ML technologies to build practical, user-friendly digital solutions.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn-grad">
+              <span>Explore Projects</span>
               <i class="fas fa-arrow-right"></i>
             </a>
-            <a href="#cv-section" class="btn-ghost">
-              <i class="fas fa-file-pdf"></i>
-              <span>Curriculum Vitae</span>
+            <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="btn-line">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn Profile</span>
             </a>
           </div>
 
-          <div class="social-row">
-            <a href="https://github.com/dhananjaniupeksha3-cell" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github"></i> GitHub
-            </a>
-            <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
+          <div class="quick-contact">
             <a href="mailto:dhananjaniupeksha3@gmail.com">
-              <i class="fas fa-envelope"></i> Email
+              <i class="fas fa-envelope"></i> dhananjaniupeksha3@gmail.com
+            </a>
+            <a href="#cv-section">
+              <i class="fas fa-file-pdf"></i> View / Download CV
             </a>
           </div>
         </div>
 
-        <div class="hero-right">
-          <div class="profile-panel">
-            <div class="panel-top">
-              <span class="mono-tag">PORTFOLIO // 2026</span>
-              <span class="status-chip">ICT Undergraduate</span>
-            </div>
-
-            <div class="stats-grid">
-              <div class="stat-box">
-                <span class="stat-num">03</span>
-                <span class="stat-label">Core Web &amp; DB Projects</span>
-              </div>
-              <div class="stat-box">
-                <span class="stat-num">08</span>
-                <span class="stat-label">Verified Certifications</span>
-              </div>
-              <div class="stat-box">
-                <span class="stat-num">8+</span>
-                <span class="stat-label">Languages &amp; Frameworks</span>
-              </div>
-              <div class="stat-box">
-                <span class="stat-num">5</span>
-                <span class="stat-label">Database Systems</span>
-              </div>
-            </div>
-
-            <div class="focus-strip">
-              <span class="focus-title">Primary Focus</span>
-              <div class="focus-chips">
-                <span>Full-Stack Web</span>
-                <span>System Analysis</span>
-                <span>MySQL &amp; Supabase</span>
-                <span>AI/ML</span>
-              </div>
+        <div class="hero-portrait-wrap">
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" alt="V.M.U. Dhananjani Portrait" class="portrait-img" />
+            <div class="portrait-caption">
+              <strong>V.M.U. Dhananjani</strong>
+              <span>BICT (Hons) • Full-Stack &amp; AI/ML</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. ABOUT ME -->
+    <!-- ABOUT ME -->
     <section id="about" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">01 / About Me</span>
-          <h2 class="sec-title">Driven by clean design, structured analysis, and real utility</h2>
+        <div class="sec-header">
+          <span class="eyebrow">01 // About Me</span>
+          <h2>Professional Summary &amp; Career Vision</h2>
         </div>
 
-        <div class="about-layout">
-          <div class="panel about-main">
-            <h3>Professional Summary</h3>
+        <div class="about-grid">
+          <div class="surface about-card">
+            <h3>Who I Am</h3>
             <p>
-              I am a motivated ICT undergraduate pursuing a <strong>Bachelor of Information and Communication Technology (Hons)</strong> at the University of Vavuniya. I have hands-on experience building full-stack web applications, designing relational and cloud database workflows, and applying structured software engineering practices.
+              I am a <strong>Bachelor of Information and Communication Technology (Hons)</strong> undergraduate at the <strong>University of Vavuniya</strong>. I enjoy turning real-world operational problems into clean, responsive web applications backed by well-structured databases and thoughtful system design.
             </p>
             <p>
-              Alongside coding, I value clarity in requirement analysis, system modelling, testing, and user experience—ensuring every application solves a clear problem smoothly.
+              From public transport tracking and telemedicine portals to personal finance analytics, I focus on usability, clear architecture, and continuous learning across modern web and AI/ML tools.
             </p>
 
-            <div class="objective-box">
-              <div class="obj-label"><i class="fas fa-compass"></i> Career Objective</div>
+            <div class="vision-box">
+              <h4><i class="fas fa-sparkles"></i> Career Objective</h4>
               <p>
-                Seeking an internship or junior role in Software Engineering, Full-Stack Web Development, or Quality Assurance where I can contribute to impactful products, learn from experienced engineers, and grow in modern web and AI technologies.
+                To grow as a Software Engineer, Full-Stack Developer, or QA/Systems Analyst through impactful internships and collaborative engineering teams while building reliable, scalable software products.
               </p>
             </div>
           </div>
 
-          <div class="about-side">
-            <div class="panel pillar">
-              <div class="pillar-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="about-pillars">
+            <div class="surface pillar-box">
+              <div class="p-icon"><i class="fas fa-code"></i></div>
               <div>
-                <h4>End-to-End Web Development</h4>
-                <p>Responsive interfaces paired with PHP, MySQL, Node.js, React, and Supabase.</p>
+                <h4>Full-Stack Web Apps</h4>
+                <p>Crafting responsive UIs and database-driven workflows using HTML5, CSS3, JavaScript, React, Node.js, PHP, MySQL, and Supabase.</p>
               </div>
             </div>
-            <div class="panel pillar">
-              <div class="pillar-icon"><i class="fas fa-sitemap"></i></div>
+            <div class="surface pillar-box">
+              <div class="p-icon"><i class="fas fa-project-diagram"></i></div>
               <div>
-                <h4>SAD &amp; Requirement Discipline</h4>
-                <p>Translating problem statements into clear use cases, workflows, wireframes, and test plans.</p>
+                <h4>System Analysis &amp; Design</h4>
+                <p>Structuring requirements, user flows, wireframes, and test cases before and during implementation.</p>
               </div>
             </div>
-            <div class="panel pillar">
-              <div class="pillar-icon"><i class="fas fa-microchip"></i></div>
+            <div class="surface pillar-box">
+              <div class="p-icon"><i class="fas fa-brain"></i></div>
               <div>
-                <h4>AI/ML &amp; Visual Analytics</h4>
-                <p>Integrating intelligent features, interactive maps (Leaflet.js), and charts (Chart.js).</p>
+                <h4>AI/ML &amp; Data Insights</h4>
+                <p>Applying AI/ML fundamentals alongside interactive maps (Leaflet.js) and data charts (Chart.js).</p>
               </div>
             </div>
           </div>
@@ -184,213 +154,257 @@
       </div>
     </section>
 
-    <!-- 3. EDUCATION -->
+    <!-- EDUCATION -->
     <section id="education" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">02 / Education</span>
-          <h2 class="sec-title">Academic Foundation</h2>
+        <div class="sec-header">
+          <span class="eyebrow">02 // Education</span>
+          <h2>Academic Background</h2>
         </div>
 
-        <div class="panel edu-card">
-          <div class="edu-top">
+        <div class="surface edu-box">
+          <div class="edu-head">
             <div>
-              <span class="edu-badge">Third-Year Undergraduate</span>
+              <span class="edu-pill">Undergraduate Degree</span>
               <h3>Bachelor of Information and Communication Technology (Hons)</h3>
-              <p class="edu-place"><i class="fas fa-university"></i> University of Vavuniya — Faculty of Technological Studies, Department of ICT</p>
+              <p class="edu-inst">
+                <i class="fas fa-university"></i> University of Vavuniya — Faculty of Technological Studies, Department of Information Communication Technology
+              </p>
             </div>
-            <div class="edu-tag">BICT (Hons)</div>
+            <span class="edu-year">2024 – Present</span>
           </div>
-          <div class="pill-list">
+
+          <div class="tag-cloud">
             <span>System Analysis &amp; Design</span>
-            <span>Web Application Development</span>
-            <span>Database Management</span>
+            <span>Web Development</span>
+            <span>Database Management Systems</span>
+            <span>Software Engineering &amp; Testing</span>
+            <span>Computer Networks &amp; IoT</span>
             <span>Object-Oriented Programming</span>
-            <span>Software Testing &amp; QA</span>
-            <span>Networking &amp; IoT</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. SKILLS -->
+    <!-- SKILLS -->
     <section id="skills" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">03 / Skills</span>
-          <h2 class="sec-title">Technical &amp; Professional Toolkit</h2>
+        <div class="sec-header">
+          <span class="eyebrow">03 // Skills</span>
+          <h2>Technical &amp; Soft Skills</h2>
         </div>
 
-        <div class="skills-bento">
-          <div class="panel skill-box">
-            <h3><i class="fas fa-code"></i> Languages</h3>
-            <div class="pill-list">
-              <span>JavaScript</span>
+        <div class="skills-grid">
+          <div class="surface skill-card">
+            <h3><i class="fas fa-terminal"></i> Programming Languages</h3>
+            <div class="tag-cloud">
               <span>Python</span>
               <span>PHP</span>
+              <span>JavaScript</span>
               <span>SQL</span>
-              <span>TypeScript</span>
-              <span>Java</span>
               <span>C</span>
               <span>C++</span>
+              <span>Java</span>
+              <span>TypeScript</span>
             </div>
           </div>
 
-          <div class="panel skill-box">
-            <h3><i class="fas fa-window-restore"></i> Web &amp; UI</h3>
-            <div class="pill-list">
+          <div class="surface skill-card">
+            <h3><i class="fas fa-globe"></i> Web Development</h3>
+            <div class="tag-cloud">
               <span>HTML5</span>
               <span>CSS3</span>
               <span>React.js</span>
               <span>Node.js</span>
               <span>Express.js</span>
               <span>Tailwind CSS</span>
-              <span>Bootstrap 5</span>
+              <span>Bootstrap</span>
             </div>
           </div>
 
-          <div class="panel skill-box">
-            <h3><i class="fas fa-database"></i> Databases &amp; BaaS</h3>
-            <div class="pill-list">
+          <div class="surface skill-card">
+            <h3><i class="fas fa-database"></i> Databases &amp; AI/ML</h3>
+            <div class="tag-cloud">
               <span>MySQL</span>
               <span>PostgreSQL</span>
               <span>MongoDB</span>
               <span>SQL Server</span>
               <span>Supabase</span>
+              <span>AI/ML Fundamentals</span>
             </div>
           </div>
 
-          <div class="panel skill-box">
-            <h3><i class="fas fa-wrench"></i> Tools &amp; Testing</h3>
-            <div class="pill-list">
+          <div class="surface skill-card">
+            <h3><i class="fas fa-sliders"></i> Testing &amp; Tools</h3>
+            <div class="tag-cloud">
+              <span>Bug Tracking</span>
+              <span>Test Case Design</span>
+              <span>Defect Reporting</span>
+              <span>Documentation</span>
               <span>Git &amp; GitHub</span>
               <span>Postman</span>
+              <span>Linux CLI</span>
               <span>Leaflet.js</span>
               <span>Chart.js</span>
               <span>XAMPP</span>
-              <span>Linux CLI</span>
-              <span>Test Case Design</span>
-              <span>Bug Tracking</span>
-            </div>
-          </div>
-
-          <div class="panel skill-box span-2">
-            <h3><i class="fas fa-handshake"></i> Soft &amp; Analytical Skills</h3>
-            <div class="pill-list">
-              <span>Problem Analysis</span>
-              <span>Requirements &amp; System Modelling</span>
-              <span>Technical Documentation</span>
-              <span>Team Collaboration</span>
-              <span>Adaptability</span>
-              <span>Self-Directed Learning</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. PROJECTS -->
+    <!-- PROJECTS (3 PROJECTS + CUSTOM VISUAL IMAGES + LIVE DEMO & LINKEDIN ONLY) -->
     <section id="projects" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">04 / Projects</span>
-          <h2 class="sec-title">Featured Software Projects</h2>
-          <p class="sec-sub">Three practical applications covering public transit, digital healthcare, and personal finance.</p>
+        <div class="sec-header">
+          <span class="eyebrow">04 // Featured Projects</span>
+          <h2>Creative Project Showcase</h2>
+          <p class="sec-desc">Three key projects built during my ICT journey — each with a custom visual preview, Live Demo, and LinkedIn showcase.</p>
         </div>
 
-        <div class="filter-tabs">
-          <button class="filter-pill active" data-filter="all">All (3)</button>
-          <button class="filter-pill" data-filter="transit">Transit &amp; Maps</button>
-          <button class="filter-pill" data-filter="health">Healthcare &amp; AI</button>
-          <button class="filter-pill" data-filter="finance">Finance &amp; PHP</button>
+        <div class="filter-bar">
+          <button class="f-btn active" data-filter="all">All Projects (3)</button>
+          <button class="f-btn" data-filter="transit">Lanka Transit Pro</button>
+          <button class="f-btn" data-filter="medicare">MediCare</button>
+          <button class="f-btn" data-filter="fintrack">FinTrack</button>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="panel proj-card" data-cat="transit">
-            <div class="proj-header accent-cyan">
-              <span class="proj-index">01</span>
-              <span class="proj-period">2024 – Present</span>
+          <!-- PROJECT 1: LANKA TRANSIT PRO -->
+          <article class="surface p-card" data-project="transit">
+            <div class="p-artwork">
+              <!-- Custom Artwork Image 1: Transit Route & Map Visual -->
+              <svg viewBox="0 0 600 340" class="p-svg" role="img" aria-label="Lanka Transit Pro visual">
+                <defs>
+                  <linearGradient id="gTransit" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0ea5e9" />
+                    <stop offset="100%" stop-color="#14b8a6" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="340" fill="url(#gTransit)" />
+                <circle cx="510" cy="70" r="95" fill="rgba(255,255,255,0.12)" />
+                <circle cx="95" cy="290" r="110" fill="rgba(255,255,255,0.08)" />
+                <path d="M 75 235 Q 210 95 320 185 T 525 105" fill="none" stroke="#ffffff" stroke-width="6" stroke-dasharray="12 10" opacity="0.85" />
+                <circle cx="75" cy="235" r="12" fill="#ffffff" />
+                <circle cx="320" cy="185" r="12" fill="#fef08a" />
+                <circle cx="525" cy="105" r="14" fill="#ffffff" />
+                <rect x="44" y="42" width="190" height="36" rx="18" fill="rgba(15,23,42,0.35)" />
+                <text x="139" y="65" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">TRANSIT &amp; QR TICKET</text>
+                <rect x="355" y="210" width="200" height="88" rx="14" fill="rgba(15,23,42,0.38)" />
+                <text x="375" y="242" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">Lanka Transit Pro</text>
+                <text x="375" y="268" fill="#e0f2fe" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Live Routes • Fare Compare • Seat Map</text>
+              </svg>
             </div>
-            <div class="proj-content">
-              <h3>Lanka Transit Pro</h3>
-              <p class="proj-role">Smart Public Transit &amp; Live Tracker</p>
-              <p class="proj-desc">
-                <strong>Problem:</strong> Commuters face fragmented schedules, unclear fares, and manual booking friction across public transit.
-              </p>
-              <p class="proj-desc">
-                <strong>Solution:</strong> Built interactive route maps, fare comparisons, scenic distance charts, seat booking, and QR e-tickets.
-              </p>
-              <div class="proj-stack">
-                <span>JavaScript</span>
-                <span>Leaflet.js</span>
-                <span>Chart.js</span>
-                <span>Bootstrap 5</span>
+
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-badge">2024 – Present</span>
+                <span class="p-stack-mini">JavaScript • Leaflet.js • Chart.js • Bootstrap 5</span>
               </div>
-              <div class="proj-actions">
-                <button class="btn-sub open-case" data-id="transit">Case Study</button>
-                <a href="https://github.com/dhananjaniupeksha3-cell" target="_blank" rel="noopener noreferrer" class="btn-main">
-                  <i class="fab fa-github"></i> GitHub
+              <h3>Lanka Transit Pro — Smart Public Transit &amp; Live Tracker</h3>
+              <p>
+                Developed a Sri Lankan public transport tracking platform with fare comparison, interactive maps, seat booking, and QR-based e-ticket generation. Integrated route visualizations and community-powered live location updates.
+              </p>
+
+              <div class="p-links">
+                <a href="https://dhananjaniupeksha3-cell.github.io/upeksha-portfolio/#projects" target="_blank" rel="noopener noreferrer" class="btn-demo">
+                  <i class="fas fa-play-circle"></i> Live Demo
+                </a>
+                <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="btn-li">
+                  <i class="fab fa-linkedin-in"></i> LinkedIn
                 </a>
               </div>
             </div>
           </article>
 
-          <!-- Project 2 -->
-          <article class="panel proj-card" data-cat="health">
-            <div class="proj-header accent-indigo">
-              <span class="proj-index">02</span>
-              <span class="proj-period">2026</span>
+          <!-- PROJECT 2: MEDICARE -->
+          <article class="surface p-card" data-project="medicare">
+            <div class="p-artwork">
+              <!-- Custom Artwork Image 2: Telemedicine & Smart Pharmacy Visual -->
+              <svg viewBox="0 0 600 340" class="p-svg" role="img" aria-label="MediCare visual">
+                <defs>
+                  <linearGradient id="gMedi" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3b82f6" />
+                    <stop offset="100%" stop-color="#8b5cf6" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="340" fill="url(#gMedi)" />
+                <circle cx="490" cy="255" r="105" fill="rgba(255,255,255,0.12)" />
+                <circle cx="110" cy="75" r="90" fill="rgba(255,255,255,0.1)" />
+                <rect x="44" y="42" width="215" height="36" rx="18" fill="rgba(15,23,42,0.35)" />
+                <text x="151" y="65" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">TELEMEDICINE &amp; AI</text>
+                <rect x="75" y="120" width="120" height="120" rx="24" fill="rgba(255,255,255,0.18)" />
+                <rect x="123" y="142" width="24" height="76" rx="6" fill="#ffffff" />
+                <rect x="97" y="168" width="76" height="24" rx="6" fill="#ffffff" />
+                <rect x="235" y="135" width="315" height="135" rx="16" fill="rgba(15,23,42,0.38)" />
+                <text x="258" y="175" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">MediCare Smart System</text>
+                <text x="258" y="206" fill="#ede9fe" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5">Patient • Doctor • Pharmacist • Admin</text>
+                <text x="258" y="234" fill="#ddd6fe" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5">AI Symptom Check • QR E-Prescription</text>
+              </svg>
             </div>
-            <div class="proj-content">
-              <h3>MediCare+</h3>
-              <p class="proj-role">Multi-Role Telemedicine &amp; Smart Pharmacy</p>
-              <p class="proj-desc">
-                <strong>Problem:</strong> Disconnected clinic scheduling, medicine stock tracking, and paper prescription checks slow care delivery.
-              </p>
-              <p class="proj-desc">
-                <strong>Solution:</strong> Created Patient, Doctor, Pharmacist, and Admin workflows with AI symptom checks and QR prescription verification.
-              </p>
-              <div class="proj-stack">
-                <span>HTML5</span>
-                <span>Tailwind CSS</span>
-                <span>JavaScript</span>
-                <span>Supabase</span>
+
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-badge">Healthcare &amp; Cloud</span>
+                <span class="p-stack-mini">HTML5 • Tailwind CSS • JavaScript • Supabase</span>
               </div>
-              <div class="proj-actions">
-                <button class="btn-sub open-case" data-id="medicare">Case Study</button>
-                <a href="https://github.com/dhananjaniupeksha3-cell" target="_blank" rel="noopener noreferrer" class="btn-main">
-                  <i class="fab fa-github"></i> GitHub
+              <h3>MediCare — Multi-Role Telemedicine &amp; Smart Pharmacy System</h3>
+              <p>
+                Developed a digital healthcare platform supporting patients, doctors, pharmacists, and administrators. Integrated video consultations, pharmacy inventory management, AI symptom checking, and electronic prescription verification.
+              </p>
+
+              <div class="p-links">
+                <a href="https://dhananjaniupeksha3-cell.github.io/upeksha-portfolio/#projects" target="_blank" rel="noopener noreferrer" class="btn-demo">
+                  <i class="fas fa-play-circle"></i> Live Demo
+                </a>
+                <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="btn-li">
+                  <i class="fab fa-linkedin-in"></i> LinkedIn
                 </a>
               </div>
             </div>
           </article>
 
-          <!-- Project 3 -->
-          <article class="panel proj-card" data-cat="finance">
-            <div class="proj-header accent-violet">
-              <span class="proj-index">03</span>
-              <span class="proj-period">2026</span>
+          <!-- PROJECT 3: FINTRACK -->
+          <article class="surface p-card" data-project="fintrack">
+            <div class="p-artwork">
+              <!-- Custom Artwork Image 3: Personal Finance & Analytics Visual -->
+              <svg viewBox="0 0 600 340" class="p-svg" role="img" aria-label="FinTrack visual">
+                <defs>
+                  <linearGradient id="gFin" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#10b981" />
+                    <stop offset="100%" stop-color="#0284c7" />
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="340" fill="url(#gFin)" />
+                <circle cx="500" cy="85" r="100" fill="rgba(255,255,255,0.12)" />
+                <rect x="44" y="42" width="185" height="36" rx="18" fill="rgba(15,23,42,0.35)" />
+                <text x="136" y="65" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">BUDGET &amp; ANALYTICS</text>
+                <rect x="65" y="215" width="44" height="75" rx="8" fill="rgba(255,255,255,0.45)" />
+                <rect x="125" y="175" width="44" height="115" rx="8" fill="rgba(255,255,255,0.7)" />
+                <rect x="185" y="130" width="44" height="160" rx="8" fill="#ffffff" />
+                <rect x="260" y="135" width="290" height="145" rx="16" fill="rgba(15,23,42,0.38)" />
+                <text x="282" y="175" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">FinTrack Manager</text>
+                <text x="282" y="206" fill="#d1fae5" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5">Budget Tracking • Savings Goals • Charts</text>
+                <text x="282" y="234" fill="#a7f3d0" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5">Dark/Light Mode • CSV Data Export</text>
+              </svg>
             </div>
-            <div class="proj-content">
-              <h3>FinTrack</h3>
-              <p class="proj-role">Personal Expense &amp; Budget Manager</p>
-              <p class="proj-desc">
-                <strong>Problem:</strong> Tracking daily spending, staying within budget limits, and exporting clean reports can be tedious.
-              </p>
-              <p class="proj-desc">
-                <strong>Solution:</strong> Developed budget &amp; savings tracking, interactive expense analytics, dark/light mode, and CSV export.
-              </p>
-              <div class="proj-stack">
-                <span>PHP</span>
-                <span>MySQL</span>
-                <span>JavaScript</span>
-                <span>Chart.js</span>
+
+            <div class="p-body">
+              <div class="p-meta">
+                <span class="p-badge">FinTech &amp; MySQL</span>
+                <span class="p-stack-mini">PHP • MySQL • JavaScript • Chart.js</span>
               </div>
-              <div class="proj-actions">
-                <button class="btn-sub open-case" data-id="fintrack">Case Study</button>
-                <a href="https://github.com/dhananjaniupeksha3-cell" target="_blank" rel="noopener noreferrer" class="btn-main">
-                  <i class="fab fa-github"></i> GitHub
+              <h3>FinTrack — Personal Expense &amp; Budget Manager</h3>
+              <p>
+                Built a mobile-friendly finance management application with budget tracking, savings goals, and interactive expense analytics. Implemented dark/light mode and CSV data export functionality.
+              </p>
+
+              <div class="p-links">
+                <a href="https://dhananjaniupeksha3-cell.github.io/upeksha-portfolio/#projects" target="_blank" rel="noopener noreferrer" class="btn-demo">
+                  <i class="fas fa-play-circle"></i> Live Demo
+                </a>
+                <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="btn-li">
+                  <i class="fab fa-linkedin-in"></i> LinkedIn
                 </a>
               </div>
             </div>
@@ -399,149 +413,127 @@
       </div>
     </section>
 
-    <!-- 6. CERTIFICATIONS & EXPERIENCE -->
+    <!-- CERTIFICATIONS -->
     <section id="certifications" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">05 / Certifications &amp; Activities</span>
-          <h2 class="sec-title">Verified Training &amp; Credentials</h2>
+        <div class="sec-header">
+          <span class="eyebrow">05 // Certifications</span>
+          <h2>Courses &amp; Credentials</h2>
         </div>
 
         <div class="cert-grid">
-          <div class="panel cert-item">
-            <span class="cert-org">SLIIT UNI</span>
-            <h4>AI/ML Engineer — Stage 1, Stage 2 &amp; Stage 3</h4>
-            <p>Completed structured AI/ML stages building practical machine learning understanding.</p>
-          </div>
-
-          <div class="panel cert-item">
-            <span class="cert-org">University of Moratuwa (CODL)</span>
-            <h4>Front-End Web Development</h4>
-            <p>Trained in responsive layout craft, HTML5, CSS3, and interactive web interfaces.</p>
-          </div>
-
-          <div class="panel cert-item">
-            <span class="cert-org">University of Moratuwa (CODL)</span>
+          <div class="surface cert-card">
+            <span class="cert-issuer">CODL, University of Moratuwa</span>
             <h4>Python for Beginners</h4>
-            <p>Foundational programming in Python syntax, logic, and data structures.</p>
+            <p>Foundational programming coursework in Python.</p>
           </div>
-
-          <div class="panel cert-item">
-            <span class="cert-org">Cisco Networking Academy • Jul 2026</span>
-            <h4>Introduction to Modern AI</h4>
-            <p>Explored core AI concepts, real-world use cases, and modern workflows.</p>
+          <div class="surface cert-card">
+            <span class="cert-issuer">CODL, University of Moratuwa</span>
+            <h4>Front-End Web Development</h4>
+            <p>Responsive web interface design and client-side development.</p>
           </div>
-
-          <div class="panel cert-item">
-            <span class="cert-org">Cisco Networking Academy • Jul 2026</span>
+          <div class="surface cert-card">
+            <span class="cert-issuer">SLIIT UNI</span>
+            <h4>AI/ML Engineer — Stage 1, Stage 2, Stage 3</h4>
+            <p>Multi-stage AI and machine learning training programme.</p>
+          </div>
+          <div class="surface cert-card">
+            <span class="cert-issuer">Cisco Networking Academy</span>
             <h4>Networking Basics</h4>
-            <p>Learned core network addressing, protocols, and connectivity fundamentals.</p>
+            <p>Core computer networking concepts and protocols.</p>
           </div>
-
-          <div class="panel cert-item">
-            <span class="cert-org">Cisco Networking Academy • Jul 2026</span>
+          <div class="surface cert-card">
+            <span class="cert-issuer">Cisco Networking Academy</span>
+            <h4>Introduction to Modern AI</h4>
+            <p>Modern artificial intelligence foundations and applications.</p>
+          </div>
+          <div class="surface cert-card">
+            <span class="cert-issuer">Cisco Networking Academy</span>
             <h4>Cisco Packet Tracer (3 Certificates)</h4>
-            <p>Completed Getting Started, Exploring Networking, and Exploring IoT.</p>
+            <p>Getting Started, Exploring Networking, and Exploring IoT.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. CV -->
+    <!-- CV SECTION -->
     <section id="cv-section" class="section">
       <div class="container">
-        <div class="panel cv-banner">
+        <div class="surface cv-card">
           <div>
-            <span class="sec-eyebrow">06 / Curriculum Vitae</span>
-            <h2>View or Download My CV</h2>
-            <p>Access the latest PDF copy of my CV with academic background, projects, skills, and certifications.</p>
-            <div class="hero-actions">
-              <a href="assets/DhananjaniCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                <i class="fas fa-eye"></i> Open CV (PDF)
+            <span class="eyebrow">06 // Curriculum Vitae</span>
+            <h2>Updated CV (PDF)</h2>
+            <p>Preview or download my CV containing full academic, project, skill, and certification details.</p>
+            <div class="hero-btns">
+              <a href="assets/DhananjaniCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-grad">
+                <i class="fas fa-eye"></i> View CV
               </a>
-              <a href="assets/DhananjaniCV.pdf" download="V_M_U_Dhananjani_CV.pdf" class="btn-ghost">
-                <i class="fas fa-download"></i> Download PDF
+              <a href="assets/DhananjaniCV.pdf" download="V_M_U_Dhananjani_CV.pdf" class="btn-line">
+                <i class="fas fa-download"></i> Download CV
               </a>
             </div>
           </div>
-          <div class="cv-badge-card">
-            <i class="fas fa-file-contract"></i>
+          <div class="cv-preview">
+            <i class="fas fa-file-pdf"></i>
             <strong>DhananjaniCV.pdf</strong>
-            <span>BICT (Hons) • Ready to View</span>
+            <span>Ready for Recruiters</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 8. CONTACT -->
+    <!-- CONTACT -->
     <section id="contact" class="section">
       <div class="container">
-        <div class="sec-head">
-          <span class="sec-eyebrow">07 / Contact</span>
-          <h2 class="sec-title">Let’s Connect</h2>
+        <div class="sec-header">
+          <span class="eyebrow">07 // Contact</span>
+          <h2>Get In Touch</h2>
         </div>
 
-        <div class="contact-layout">
-          <div class="panel contact-links">
-            <a href="mailto:dhananjaniupeksha3@gmail.com" class="c-row">
+        <div class="contact-grid">
+          <div class="surface c-info">
+            <a href="mailto:dhananjaniupeksha3@gmail.com" class="c-link">
               <i class="fas fa-envelope"></i>
               <div>
                 <small>Email</small>
                 <strong>dhananjaniupeksha3@gmail.com</strong>
               </div>
             </a>
-            <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="c-row">
+            <a href="https://linkedin.com/in/upeksha-dhananjani" target="_blank" rel="noopener noreferrer" class="c-link">
               <i class="fab fa-linkedin"></i>
               <div>
                 <small>LinkedIn</small>
                 <strong>linkedin.com/in/upeksha-dhananjani</strong>
               </div>
             </a>
-            <a href="https://github.com/dhananjaniupeksha3-cell" target="_blank" rel="noopener noreferrer" class="c-row">
-              <i class="fab fa-github"></i>
-              <div>
-                <small>GitHub</small>
-                <strong>github.com/dhananjaniupeksha3-cell</strong>
-              </div>
-            </a>
           </div>
 
-          <form class="panel c-form" id="c-form" novalidate>
-            <div class="field">
-              <label for="c-name">Name</label>
-              <input type="text" id="c-name" placeholder="Your name" required />
+          <form class="surface c-form" id="contact-form" novalidate>
+            <div class="input-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required />
             </div>
-            <div class="field">
-              <label for="c-email">Email</label>
-              <input type="email" id="c-email" placeholder="you@example.com" required />
+            <div class="input-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="Enter your email" required />
             </div>
-            <div class="field">
-              <label for="c-msg">Message</label>
-              <textarea id="c-msg" rows="4" placeholder="Tell me about an opportunity or project..." required></textarea>
+            <div class="input-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
             </div>
-            <button type="submit" class="btn-primary w-full">
+            <button type="submit" class="btn-grad full-w">
               <i class="fas fa-paper-plane"></i> Send Message
             </button>
-            <p class="c-status" id="c-status"></p>
+            <p class="form-msg" id="form-msg"></p>
           </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Case Study Modal -->
-  <div class="modal-overlay" id="case-modal" aria-hidden="true">
-    <div class="panel modal-box">
-      <button class="modal-x" id="modal-x" aria-label="Close modal">&times;</button>
-      <span class="sec-eyebrow" id="m-tag">Case Study</span>
-      <h3 id="m-title">Title</h3>
-      <div id="m-body"></div>
-    </div>
-  </div>
-
   <footer class="footer">
-    <div class="container foot-inner">
-      <span>© 2026 V.M.U. Dhananjani — TICT2252 Portfolio</span>
+    <div class="container foot-row">
+      <span>© 2026 V.M.U. Dhananjani</span>
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
